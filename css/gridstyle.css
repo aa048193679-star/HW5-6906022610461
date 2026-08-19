@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a:link {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:visited {
+  color: rgb(0, 0, 0);
+}
+
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "topmanu topmanu"
+        "contentH membership"
+        "contentL membership"
+        "footer footer";
+    grid-template-columns: 3fr 1fr;
+    gap: 10px;
+}
+
+.header {
+    grid-area: header;
+    text-align: center;
+}
+
+.topmanu {
+    text-align: left;
+    grid-area: topmanu;
+    background-color: rgb(133, 200, 255);
+    padding: 20px;
+    word-spacing: 20px;
+}
+
+.contentH {
+    grid-area: contentH;
+    background-color: rgb(133, 200, 255);
+    padding: 15px;
+    padding-top: 5px;
+}
+
+.contentL {
+    grid-area: contentL;
+    background-color: rgb(133, 200, 255);
+    padding: 15px;
+    padding-top: 5px;
+}
+
+.membership {
+    grid-area: membership;
+    background-color: rgb(133, 200, 255);
+    padding: 20px;
+}
+
+.membership input[type="text"],
+.membership input[type="email"],
+.membership input[type="password"],
+.membership input[type="tel"],
+.membership select {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0px;
+    border: 1px solid rgb(185, 181, 181);
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.membership button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    color: ghostwhite;
+    border: 1px solid rgb(10, 24, 155);
+    background-color: rgb(10, 24, 155);
+    font-size: 15px;
+}
+
+.secret p {
+    color: rgb(122, 118, 118);
+}
+
+.footer {
+    grid-area: footer;
+    text-align: center;
+}
