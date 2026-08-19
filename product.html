@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA</title>
+    <link rel="stylesheet" href="css/gridstyle.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="images/header.jpg" alt="header" width="100%">
+        </div>
+
+        <div class="topmanu">
+            <a href="index.html">Home</a>
+            <a href="product.html">Products</a>
+        </div>
+
+        <div class="contentH">
+            <h2>Our Catalog</h2>
+            <p>Browse products and details below.</p>
+            <img src="images/product1.jpg" alt="product1" width="600px" height="600px">
+        </div>
+
+        <div class="contentL">
+            <h2>Product Name</h2>
+            <p>Short description, price, and actions (add to cart, view details).</p>
+            <img src="images/product2.jpg" alt="product2" width="600px" height="600px">
+        </div>
+
+        <div class="membership">
+            <h3>สมัครสมาชิก</h3>
+            <form>
+                <label><b>ชื่อ</b></label> <br>
+                <input type="text" pattern="[ก-ฮะ-์]+" placeholder="ชื่อจริง"> <br>
+                <label><b>นามสกุล</b></label> <br>
+                <input type="text" pattern="[ก-ฮะ-์]+" placeholder="นามสกุล"> <br>
+                <label><b>อีเมล</b></label> <br>
+                <input type="email" placeholder="aura@gmail.com"> <br>
+                <label><b>รหัสผ่าน</b></label> <br>
+                <input type="password" minlength="8" placeholder="อย่างน้อย 8 ตัวอักษร"> <br>
+                <label><b>ยืนยันรหัสผ่าน</b></label> <br>
+                <input type="password" minlength="8" placeholder="ยืนยันรหัสผ่าน"> <br>
+                <label><b>เบอร์ติดต่อ</b></label> <br>
+                <input type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="083-xxx-xxxx"> <br>
+                <label><b>เพศ</b></label><br>
+                <input type="radio" name="gender"> 
+                <label>ชาย</label> <br>
+                <input type="radio" name="gender"> 
+                <label>หญิง</label> <br>
+                <input type="radio" name="gender"> 
+                <label>ไม่ระบุ</label> <br>
+                <br>
+                <input type="checkbox" name="offer1">
+                <label for="offer1">รับข่าวสาร</label>
+                <input type="checkbox" name="offer2">
+                <label for="offer2">โปรโมชั่น</label>
+                <input type="checkbox" name="offer3">
+                <label for="offer3">กิจกรรม</label> <br>
+                <br>
+                <label><b>ประเภทมาชิก</b></label> <br>
+                <select>
+                    <option>Premium</option>
+                    <option>VIP</option>
+                    <option>Normal</option>
+                </select> <br>
+                <input type="checkbox">
+                <label><b>ยอมรับข้อตกลงและเงื่อนไข</b></label> <br>
+                <br>
+                <button type="submit">สมัครสมาชิก</button>
+                <div class="secret">
+                    <p>เราจะเก็บข้อมูลของคุณเป็นความลับ</p>
+                </div>
+            </form>
+        </div>
+
+        <div class="footer">
+            <img src="images/footer.jpg" alt="footer" width="100%">
+        </div>
+    </div>
+</body>
+</html>
